@@ -12,7 +12,7 @@ VALUES (1, 'admin', '1,2'),
 
 -- USUARIO POR DEFECTO --------
 INSERT INTO `tb_usuarios` (`id_usuario`, `nombre`, `apellidos`, `usu_defecto`, `fk_rol`, `dni`) 
-VALUES('1', 'default name', 'default surnames', 1, 1, 'X0000000T');
+VALUES(1, 'Administrador', 'Administrador', 1, 1, '99999972C');
 
 -- Proveedores por defecto --
 INSERT INTO `tb_proveedores` (`id_proveedor`, `nombre`, `orden`)
